@@ -1,0 +1,49 @@
+{
+  "name": "gateway",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "description": "A high-performance, enterprise-ready API Gateway engineered with Hono and Node.js. Developed with a strict modular architecture to support a 'Gateway-as-a-Service' business model, enabling the seamless integration of pluggable, monetizable SaaS modules. This project demonstrates high-throughput routing, edge-ready middleware orchestration, and a scalable infrastructure designed for modern microservice ecosystems.",
+  "keywords": [
+    "hono",
+    "honojs",
+    "nodejs",
+    "api-gateway",
+    "system-design",
+    "pluggable-architecture",
+    "saas-infrastructure",
+    "middleware-orchestration",
+    "microservices-gateway",
+    "enterprise-ready",
+    "high-throughput",
+    "distributed-systems",
+    "api-monetization",
+    "modular-backend",
+    "typescript"
+  ],
+  "homepage": "https://github.com/dev-1603/api-gateway",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dev-1603/api-gateway.git"
+  },
+  "author": "Debjyoti Mohapatra",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^3.0.0",
+    "@hono/node-server": "^1.0.0",
+    "hono-rate-limiter": "^1.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^3.0.0",
+    "typescript": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.0"
+  }
+}
